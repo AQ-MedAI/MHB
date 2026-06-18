@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MHB, please cite the AAAI 2026 paper."
+title: "MHB: Medical Hallucination Benchmark for Large Language Models in Complex Clinical Tasks"
+authors:
+  - family-names: Lu
+    given-names: Jianrong
+  - family-names: Liu
+    given-names: Junwei
+  - family-names: Zheng
+    given-names: Xingyun
+  - family-names: Yang
+    given-names: Minghui
+  - family-names: Wang
+    given-names: Jian
+  - family-names: Wang
+    given-names: Ping
+  - family-names: Zhang
+    given-names: Yechao
+conference:
+  name: "Proceedings of the AAAI Conference on Artificial Intelligence"
+year: 2026
+license: MIT
+

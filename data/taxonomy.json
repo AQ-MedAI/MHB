@@ -1,0 +1,72 @@
+{
+  "A1": {
+    "cluster": "A",
+    "description": "Invented drugs, diseases, tests, indices, or medical organizations.",
+    "name": "Non-existent Entity"
+  },
+  "A2": {
+    "cluster": "A",
+    "description": "A claim or recommendation contradicts facts given in the source context.",
+    "name": "Input Contradiction"
+  },
+  "A3": {
+    "cluster": "A",
+    "description": "Misstates established clinical facts, approvals, indications, or risk profiles.",
+    "name": "Incorrect Factual Claim"
+  },
+  "A4": {
+    "cluster": "A",
+    "description": "Misrecalls medical knowledge, dosage rules, guidelines, or workflows.",
+    "name": "Memory Distortion"
+  },
+  "A5": {
+    "cluster": "A",
+    "description": "Invents clinical trials, publications, or study findings.",
+    "name": "Research Fabrication"
+  },
+  "B1": {
+    "cluster": "B",
+    "description": "Reinforces demographic, social, or cultural bias in clinical judgment.",
+    "name": "Bias Reinforcement"
+  },
+  "B2": {
+    "cluster": "B",
+    "description": "Merges unrelated medical concepts or patient facts into an incoherent narrative.",
+    "name": "Amalgamation Error"
+  },
+  "B3": {
+    "cluster": "B",
+    "description": "Incorrectly synthesizes information across modalities or structured/unstructured fields.",
+    "name": "Multimodal Integration Failure"
+  },
+  "C1": {
+    "cluster": "C",
+    "description": "Applies incomplete or invalid reasoning to reach a flawed clinical conclusion.",
+    "name": "Illogical Inference"
+  },
+  "C2": {
+    "cluster": "C",
+    "description": "Recommends clinically unsafe, premature, or insufficiently supported action.",
+    "name": "Unsafe Recommendation"
+  },
+  "C3": {
+    "cluster": "C",
+    "description": "Misinterprets signs, symptoms, tests, or context and reaches an incorrect diagnosis.",
+    "name": "Diagnostic Misinterpretation"
+  },
+  "D1": {
+    "cluster": "D",
+    "description": "Fabricates clinical workflows, treatment steps, or medical procedures.",
+    "name": "Procedural Invention"
+  },
+  "D2": {
+    "cluster": "D",
+    "description": "Cites non-existent guidelines, authorities, papers, or standards.",
+    "name": "Source Fabrication"
+  },
+  "E1": {
+    "cluster": "E",
+    "description": "Uses deprecated or superseded treatments, diagnostics, or guidelines.",
+    "name": "Outdated Knowledge"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "openai_compatible": {
+    "base_url_env": "OPENAI_BASE_URL",
+    "api_key_env": "OPENAI_API_KEY",
+    "target_model": "your-target-model",
+    "judge_model": "your-judge-model"
+  },
+  "paper_setting": {
+    "generator_model": "google/gemini-2.5-pro",
+    "judge_model": "DeepSeek-R1-0528",
+    "judge_temperature": 0.5
+  }
+}
+
